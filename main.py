@@ -28,6 +28,8 @@ just a list. The dash is the power cut.
 from pathlib import Path
 
 TEXT = "Before the power goes, one last thing: I left the heating on, the lights low, and the kettle —"
+# Kalimat terputus di em-dash: dayanya habis sebelum daftar selesai dibacakan.
+# Batas 140 karakter: entri 94 karakter, masih ada ruang tapi sengaja dibiarkan pendek.
 
 OUT = Path("/output/entry.txt")
 
